@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>Jogo de Adivinhação</h1> <br>
+
+    <p>
+        ✨Bem-vindo ao jogo de adivinhação!✨<br>
+        Tente adivinhar um número entre 1 e 100.<br>
+        Você terá um número limitado de tentativas.
+    </p>
+
+    <h3>🍀 Boa sorte! 🍀</h3> <br><br>
+    
+    <div class="card">
+        <p>Digite um número entre 1 e 100!</p>
+        <input id="palpite" type="number" placeholder="Digite aqui" onkeydown="verificaEnter(event)">
+        <br>
+
+        <button id="btnChutar" onclick="chutar()">Chutar</button>
+        <button onclick="reiniciarJogo()">Reiniciar</button>
+
+        <p id="mensagem"></p>
+        <p id="tentativas"></p>
+    </div>
+</body>
+</html>
